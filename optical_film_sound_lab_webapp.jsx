@@ -3,8 +3,7 @@ export default function OpticalFilmSoundLab() {
     <div className="w-full min-h-screen bg-black text-white p-6 font-sans">
       <h1 className="text-4xl font-bold mb-4">Optical Film Sound Lab</h1>
       <p className="text-zinc-300 mb-6 max-w-3xl">
-        Load a film/video file and convert the moving image into sound using multiple optical soundtrack techniques inspired by experimental cinema, scan synthesis, and vintage optical film readers.
-      </p>
+        Load a film/video file and convert the moving image into sound 
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
         <div className="lg:col-span-2 bg-zinc-900 rounded-3xl p-4 shadow-2xl border border-zinc-800">
